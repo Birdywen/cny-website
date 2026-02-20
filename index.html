@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfred University · Lunar New Year Celebration</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Cinzel:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <canvas id="fireworks"></canvas>
+
+  <!-- 背景音乐 -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music-compressed.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 音乐控制按钮 -->
+  <div class="music-btn" id="musicBtn" title="背景音乐 Background Music">
+    <div class="music-icon" id="musicIcon">🎵</div>
+    <div class="music-bars" id="musicBars">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="nav">
+      <span class="logo-zh">新春晚会</span>
+      <span class="logo-en">Alfred University · Lunar New Year</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#program">Program</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <img src="images/event-poster.jpg" alt="poster" class="hero-poster-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-corner tl"></div>
+    <div class="hero-corner tr"></div>
+    <div class="hero-corner bl"></div>
+    <div class="hero-corner br"></div>
+    <div class="hero-content">
+      <div class="hero-tag">🏮 Alfred University Presents</div>
+      <h1 class="hero-title-zh">新春晚会</h1>
+      <div class="hero-divider"><span>✦</span></div>
+      <h1 class="hero-title-en">Lunar New Year Celebration</h1>
+      <p class="hero-subtitle">春节联欢 · Music · Dance · Community · Joy</p>
+      <div class="hero-icons">
+        <span>🐉</span><span>🥋</span><span>🎵</span><span>🎻</span><span>🎤</span><span>🏮</span>
+      </div>
+      <a href="#program" class="btn-primary">节目单 &nbsp;·&nbsp; View Program</a>
+    </div>
+    <div class="scroll-hint">↓ &nbsp; scroll to explore</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span>🧧 新年快乐 Happy New Year</span>
+      <span>🐉 舞龙表演 Dragon Dance</span>
+      <span>🥋 太极表演 Tai Chi Performance</span>
+      <span>🎵 上海滩 Shanghai Beach</span>
+      <span>🎻 大提琴钢琴合奏 Cello &amp; Piano Duet</span>
+      <span>🎤 合唱新年好 Happy New Year Chorus</span>
+      <span>🎶 古筝班合奏 Guzheng Ensemble</span>
+      <span>🏮 阖家团圆 Family Reunion</span>
+      <span>✦ Alfred University Lunar New Year ✦</span>
+      <span>🧧 新年快乐 Happy New Year</span>
+      <span>🐉 舞龙表演 Dragon Dance</span>
+      <span>🥋 太极表演 Tai Chi Performance</span>
+      <span>🎵 上海滩 Shanghai Beach</span>
+      <span>🎻 大提琴钢琴合奏 Cello &amp; Piano Duet</span>
+      <span>🎤 合唱新年好 Happy New Year Chorus</span>
+      <span>🎶 古筝班合奏 Guzheng Ensemble</span>
+      <span>🏮 阖家团圆 Family Reunion</span>
+      <span>✦ Alfred University Lunar New Year ✦</span>
+    </div>
+  </div>
+
+  <!-- WELCOME -->
+  <section class="welcome">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">致辞 · Welcome</div>
+        <h2 class="sec-zh">欢迎致辞</h2>
+        <h2 class="sec-en">Welcome Notes</h2>
+        <div class="sec-rule"><span>✦</span></div>
+      </div>
+      <div class="welcome-grid">
+
+        <!-- 校长 Mark Zupan -->
+        <div class="welcome-card reveal">
+          <div class="welcome-img">
+            <img src="images/president-zupan.jpg" alt="Dr. Mark Zupan" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+          </div>
+          <div class="welcome-body">
+            <div class="welcome-role">Alfred University President</div>
+            <h3 class="welcome-name-en">Dr. Mark Zupan</h3>
+            <h3 class="welcome-name-zh">马克·祖潘博士</h3>
+            <div class="welcome-rule"></div>
+            <p class="welcome-desc-zh">阿尔弗莱德大学校长马克·祖潘博士莅临晚会并致欢迎词，表达他的农历新年祝福，以及对校园多元文化交流的大力支持。</p>
+            <p class="welcome-desc-en">Alfred University President Dr. Mark Zupan honored the celebration with a warm welcome address, expressing his Lunar New Year wishes and his commitment to fostering multicultural exchange on campus.</p>
+
+          </div>
+        </div>
+
+        <!-- Dr. Angie Taylor -->
+        <div class="welcome-card reveal">
+          <div class="welcome-img">
+            <img src="images/dr-angie-taylor.jpg" alt="Dr. Angie Taylor">
+          </div>
+          <div class="welcome-body">
+            <div class="welcome-role">Chief Diversity Officer · Alfred University</div>
+            <h3 class="welcome-name-en">Dr. Angie Taylor</h3>
+            <h3 class="welcome-name-zh">安吉·泰勒博士</h3>
+            <div class="welcome-rule"></div>
+            <p class="welcome-desc-zh">阿尔弗莱德大学首席多元文化官安吉·泰勒博士担任晚会主持并致开幕词，以温暖有力的致辞彰显了学校对多元文化包容与平等的坚定承诺。</p>
+            <p class="welcome-desc-en">Dr. Angie Taylor, Chief Diversity Officer of Alfred University, served as emcee and delivered the opening remarks, celebrating the university's commitment to diversity, equity, and cultural inclusion.</p>
+          </div>
+        </div>
+
+
+        <!-- 吴中蓓 Daisy Wu -->
+        <div class="welcome-card reveal">
+          <div class="welcome-img">
+            <img src="images/daisy-wu.jpg" alt="Daisy Wu" style="width:100%;height:100%;object-fit:cover;object-position:right center;">
+          </div>
+          <div class="welcome-body">
+            <div class="welcome-role">Professor · Alfred University</div>
+            <h3 class="welcome-name-en">Daisy Wu</h3>
+            <h3 class="welcome-name-zh">吴中蓓</h3>
+            <div class="welcome-rule"></div>
+            <p class="welcome-desc-zh">吴中蓓教授是农历新年晚会的发起人和组织者之一。她是阿尔弗莱德大学中文系与音乐表演艺术系教授。她多年来的热忱与辛勤耕耘，使得这场跨文化盛典得以年年精彩绽放。</p>
+            <p class="welcome-desc-en">Professor Daisy Wu is one of the organizers of this Lunar New Year Celebration. She serves as Clinical Associate Professor of Music and Language at Alfred University. Her tireless dedication to sharing cultures has made this annual celebration a beloved tradition on campus.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM -->
+  <section id="program" class="program">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">节目单 · Program</div>
+        <h2 class="sec-zh">晚会节目</h2>
+        <h2 class="sec-en">Evening Program</h2>
+        <div class="sec-rule"><span>✦</span></div>
+      </div>
+      <div class="program-cards">
+
+        <!-- 01 舞龙 -->
+        <div class="program-card reveal">
+          <div class="pc-img">
+            <img src="images/event-photo1.jpg" alt="Dragon Dance">
+            <div class="pc-img-overlay"></div>
+            <div class="pc-num">01</div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-icon">🐉</div>
+            <h3 class="pc-zh">舞龙表演</h3>
+            <p class="pc-en">Dragon Dance</p>
+            <div class="pc-rule"></div>
+            <p class="pc-desc-zh">气势磅礴的舞龙表演，锣鼓喧天，龙腾四海，开场即点燃全场热情。传统舞龙艺术在异乡土地上绽放，展示中华文化的力量与活力。</p>
+            <p class="pc-desc-en">The spectacular dragon dance opens the evening with thundering drums and breathtaking choreography, bringing ancient Chinese tradition alive at Alfred University.</p>
+          </div>
+        </div>
+
+        <!-- 02 太极 -->
+        <div class="program-card reverse reveal">
+          <div class="pc-img">
+            <img src="images/event-photo6.jpg" alt="Tai Chi">
+            <div class="pc-img-overlay"></div>
+            <div class="pc-num">02</div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-icon">🥋</div>
+            <h3 class="pc-zh">太极班表演</h3>
+            <p class="pc-en">Tai Chi Performance</p>
+            <div class="pc-rule"></div>
+            <p class="pc-desc-zh">以柔克刚，以静制动。太极班同学以行云流水的动作诠释东方哲学之美，刚柔并济，展现中国传统武术文化的深厚底蕴。</p>
+            <p class="pc-desc-en">Flowing movements that embody the philosophy of balance and harmony. The Tai Chi class demonstrates the grace and depth of traditional Chinese martial arts.</p>
+          </div>
+        </div>
+
+        <!-- 03 空竹 -->
+        <div class="program-card reveal">
+          <div class="pc-img">
+            <img src="images/empty-bamboo-combined.jpg" alt="Lauren Zhan & Veronica Zhang" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div class="pc-img-overlay"></div>
+            <div class="pc-num">03</div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-icon">🎪</div>
+            <h3 class="pc-zh">空竹表演</h3>
+            <p class="pc-en">Chinese Whistling Yo-Yo Performance</p>
+            <div class="pc-rule"></div>
+            <p class="pc-desc-zh">空竹腾飞，技艺超群。Lauren Zhan 钢琴伴奏，Veronica Zhang 倾情献上空竹表演，将传统民间杂技与音乐完美融合，令观众叹为观止。</p>
+            <p class="pc-desc-en">A breathtaking Chinese Whistling Yo-Yo performance by Veronica Zhang, accompanied by Lauren Zhan on piano — a stunning blend of traditional folk art and live music that left the audience in awe.</p>
+            <div class="pc-performers">
+              <span>🎹 Lauren Zhan · 钢琴伴奏 Piano</span>
+              <span>🪀 Veronica Zhang · 空竹表演 Chinese Whistling Yo-Yo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04 上海滩 -->
+        <div class="program-card reverse reveal">
+          <div class="pc-img">
+            <img src="images/maura-dunham.jpg" alt="Shanghai Beach">
+            <div class="pc-img-overlay"></div>
+            <div class="pc-num">04</div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-icon">🎵</div>
+            <h3 class="pc-zh">粤语歌曲《上海滩》</h3>
+            <p class="pc-en">Cantonese Classic: "Shanghai Beach"</p>
+            <div class="pc-rule"></div>
+            <p class="pc-desc-zh">浪奔浪流，万里滔滔江水永不休。经典粤语名曲《上海滩》勾起几代人的共同记忆，在 Alfred 大学的舞台上再现经典旋律，情深意浓。</p>
+            <p class="pc-desc-en">The timeless Cantonese classic that has touched generations. "Shanghai Beach" resonates with nostalgia and emotion, performed with passion on the Alfred stage.</p>
+            <div class="pc-performers">
+              <span>🎤 Maura Dunham · 演唱 Vocalist</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 05 大提琴钢琴 -->
+        <div class="program-card reveal">
+          <div class="pc-img">
+            <img src="images/event-photo3.jpg" alt="Cello Piano">
+            <div class="pc-img-overlay"></div>
+            <div class="pc-num">05</div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-icon">🎻</div>
+            <h3 class="pc-zh">大提琴钢琴合奏</h3>
+            <p class="pc-en">Cello &amp; Piano Duet</p>
+            <div class="pc-rule"></div>
+            <p class="pc-desc-zh">社区小朋友带来的大提琴与钢琴合奏，稚嫩的演奏充满童真与热情。东西方乐器的完美融合，奏响跨越文化的美妙乐章。</p>
+            <p class="pc-desc-en">Young community musicians perform a heartwarming cello and piano duet — a beautiful fusion of Eastern spirit and Western classical instruments.</p>
+          </div>
+        </div>
+
+        <!-- 06 合唱 -->
+        <div class="program-card reverse reveal">
+          <div class="pc-img">
+            <img src="images/event-photo4.jpg" alt="Chorus">
+            <div class="pc-img-overlay"></div>
+            <div class="pc-num">06</div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-icon">🎤</div>
+            <h3 class="pc-zh">合唱《新年好》</h3>
+            <p class="pc-en">Chorus: "Happy New Year"</p>
+            <div class="pc-rule"></div>
+            <p class="pc-desc-zh">社区小朋友齐声合唱《新年好》，童声清脆悦耳，笑脸洋溢春意。这是来自下一代的美好祝愿，也是跨越文化的友谊之声。</p>
+            <p class="pc-desc-en">Children from the community join together to sing "Happy New Year" in chorus — pure voices ringing out with joy, hope, and the spirit of the season.</p>
+          </div>
+        </div>
+
+        <!-- 07 古筝 -->
+        <div class="program-card reveal">
+          <div class="pc-img">
+            <img src="images/event-photo8.jpg" alt="Guzheng">
+            <div class="pc-img-overlay"></div>
+            <div class="pc-num">07</div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-icon">🎶</div>
+            <h3 class="pc-zh">古筝班合奏</h3>
+            <p class="pc-en">Guzheng Ensemble</p>
+            <div class="pc-rule"></div>
+            <p class="pc-desc-zh">悠扬的古筝旋律，如流水般倾泻而出。古筝班同学以精湛的演奏技艺，将中国传统音乐之美完美呈现，余音绕梁，令人陶醉。</p>
+            <p class="pc-desc-en">The resonant tones of the guzheng fill the hall with the timeless beauty of Chinese music. A mesmerizing performance that bridges centuries of musical heritage.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">活动照片 · Gallery</div>
+        <h2 class="sec-zh">晚会留影</h2>
+        <h2 class="sec-en">Celebration Moments</h2>
+        <div class="sec-rule"><span>✦</span></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-1 reveal">
+          <img src="images/event-photo1.jpg" alt="Dragon Dance">
+          <div class="gallery-cap"><span>舞龙表演 · Dragon Dance</span></div>
+        </div>
+        <div class="gallery-item gi-2 reveal">
+          <img src="images/event-photo2.jpg" alt="Dragon Dance 2">
+          <div class="gallery-cap"><span>舞龙现场 · Dragon Dance</span></div>
+        </div>
+        <div class="gallery-item gi-3 reveal">
+          <img src="images/event-photo6.jpg" alt="Tai Chi">
+          <div class="gallery-cap"><span>太极表演 · Tai Chi</span></div>
+        </div>
+        <div class="gallery-item gi-4 reveal">
+          <img src="images/empty-bamboo-show.jpg" alt="Empty Bamboo Show">
+          <div class="gallery-cap"><span>空竹表演 · Chinese Whistling Yo-Yo</span></div>
+        </div>
+        <div class="gallery-item gi-5 reveal">
+          <img src="images/veronica-max.jpg" alt="Veronica Zhang and Max Rasilla">
+          <div class="gallery-cap"><span>主持人 · Veronica Zhang &amp; Max Rasilla</span></div>
+        </div>
+        <div class="gallery-item gi-6 reveal">
+          <img src="images/dr-angie-taylor.jpg" alt="Dr. Angie Taylor">
+          <div class="gallery-cap"><span>Dr. Angie Taylor · 开幕致辞 Opening Remarks</span></div>
+        </div>
+        <div class="gallery-item gi-7 reveal">
+          <img src="images/event-photo3.jpg" alt="Music Ensemble">
+          <div class="gallery-cap"><span>家庭音乐合奏 · Music Ensemble</span></div>
+        </div>
+        <div class="gallery-item gi-8 reveal">
+          <img src="images/event-photo4.jpg" alt="Chorus">
+          <div class="gallery-cap"><span>合唱新年好 · Happy New Year Chorus</span></div>
+        </div>
+        <div class="gallery-item gi-9 reveal">
+          <img src="images/event-photo5.jpg" alt="Audience">
+          <div class="gallery-cap"><span>观众现场 · Audience</span></div>
+        </div>
+        <div class="gallery-item gi-10 reveal">
+          <img src="images/event-photo7.jpg" alt="Community Performance">
+          <div class="gallery-cap"><span>社区节目 · Community Performance</span></div>
+        </div>
+        <div class="gallery-item gi-11 reveal">
+          <img src="images/event-photo8.jpg" alt="Guzheng">
+          <div class="gallery-cap"><span>古筝合奏 · Guzheng Ensemble</span></div>
+        </div>
+        <div class="gallery-item gi-12 reveal">
+          <img src="images/gallery-new1.jpg" alt="Celebration Moment">
+          <div class="gallery-cap"><span>晚会掠影 · Celebration Moments</span></div>
+        </div>
+        <div class="gallery-item gi-13 reveal">
+          <img src="images/gallery-new2.jpg" alt="Celebration Moment">
+          <div class="gallery-cap"><span>晚会掠影 · Celebration Moments</span></div>
+        </div>
+        <div class="gallery-item gi-14 reveal">
+          <img src="images/gallery-new3.jpg" alt="Celebration Moment">
+          <div class="gallery-cap"><span>晚会掠影 · Celebration Moments</span></div>
+        </div>
+        <div class="gallery-item gi-15 reveal">
+          <img src="images/gallery-new4.jpg" alt="Celebration Moment">
+          <div class="gallery-cap"><span>晚会掠影 · Celebration Moments</span></div>
+        </div>
+        <div class="gallery-item gi-16 reveal">
+          <img src="images/gallery-new5.jpg" alt="Celebration Moment">
+          <div class="gallery-cap"><span>晚会掠影 · Celebration Moments</span></div>
+        </div>
+        <div class="gallery-item gi-17 reveal">
+          <img src="images/gallery-new6.jpg" alt="Celebration Moment">
+          <div class="gallery-cap"><span>晚会掠影 · Celebration Moments</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <div class="section-tag">关于 · About</div>
+          <h2 class="sec-zh">关于晚会</h2>
+          <h2 class="sec-en">About the Celebration</h2>
+          <p class="about-desc-zh">阿尔弗莱德大学农历新年晚会是校园内最受期待的文化盛事之一。每年春节，来自中国及亚裔社区的师生与本地朋友欢聚一堂，以音乐、舞蹈、表演共庆新春佳节，传递中华文化的温度与活力。</p>
+          <p class="about-desc-en">Alfred University's Lunar New Year Celebration is one of the most anticipated cultural events on campus. Students, faculty, and community members gather each year to share music, dance, and the warmth of the Spring Festival tradition.</p>
+          <div class="about-stats">
+            <div class="stat"><div class="stat-num">7</div><div class="stat-label">精彩节目<br>Performances</div></div>
+            <div class="stat"><div class="stat-num">🏮</div><div class="stat-label">文化传承<br>Cultural Heritage</div></div>
+            <div class="stat"><div class="stat-num">❤️</div><div class="stat-label">社区连结<br>Community Bond</div></div>
+          </div>
+        </div>
+        <div class="about-poster">
+          <img src="images/event-poster.jpg" alt="Event Poster">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLESSINGS -->
+  <section class="blessings">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">祝福 · Blessings</div>
+        <h2 class="sec-zh">新春祝福</h2>
+        <h2 class="sec-en">New Year Wishes</h2>
+        <div class="sec-rule"><span>✦</span></div>
+      </div>
+      <div class="blessings-grid">
+        <div class="blessing-card reveal" style="--d:0s"><div class="b-zh">新年快乐</div><div class="b-en">Happy New Year</div></div>
+        <div class="blessing-card reveal" style="--d:0.1s"><div class="b-zh">龙马精神</div><div class="b-en">Dragon-Horse Spirit</div></div>
+        <div class="blessing-card reveal" style="--d:0.2s"><div class="b-zh">阖家团圆</div><div class="b-en">Family Reunion</div></div>
+        <div class="blessing-card reveal" style="--d:0.3s"><div class="b-zh">万事如意</div><div class="b-en">All the Best</div></div>
+        <div class="blessing-card reveal" style="--d:0.4s"><div class="b-zh">身体健康</div><div class="b-en">Good Health</div></div>
+        <div class="blessing-card reveal" style="--d:0.5s"><div class="b-zh">学业有成</div><div class="b-en">Academic Success</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOSTS -->
+  <section class="hosts">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">主持人 · Hosts</div>
+        <h2 class="sec-zh">晚会主持</h2>
+        <h2 class="sec-en">Your Hosts</h2>
+        <div class="sec-rule"><span>✦</span></div>
+      </div>
+      <div class="hosts-card reveal">
+        <div class="hosts-img">
+          <img src="images/veronica-max.jpg" alt="Veronica Zhang and Max Rasilla">
+        </div>
+        <div class="hosts-body">
+          <div class="welcome-role">晚会主持人 · Masters of Ceremony</div>
+          <h3 class="welcome-name-en">Veronica Zhang &amp; Max Rasilla</h3>
+          <div class="welcome-rule"></div>
+          <p class="welcome-desc-zh">Veronica Zhang 与 Max Rasilla 共同主持本届农历新年晚会，以流利的中英双语串联全场节目，带动现场气氛，展现了 Alfred 大学学生的热情与活力。</p>
+          <p class="welcome-desc-en">Veronica Zhang and Max Rasilla co-hosted the evening, guiding the audience through each program with warmth, humor, and bilingual charm — a true reflection of Alfred University's vibrant and inclusive community.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- MESSAGES -->
+  <section class="messages-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">留言 · Messages</div>
+        <h2 class="sec-zh">新春留言</h2>
+        <h2 class="sec-en">Leave a Blessing</h2>
+        <div class="sec-rule"><span>✦</span></div>
+      </div>
+
+      <!-- 留言表单 -->
+      <div class="msg-form-wrap reveal">
+        <div class="msg-form">
+          <div class="msg-form-row">
+            <input type="text" id="msgName" placeholder="您的名字 Your Name (optional)" maxlength="50" />
+          </div>
+          <div class="msg-form-row">
+            <textarea id="msgText" placeholder="写下您的新春祝福 Leave your New Year blessing..." maxlength="200" rows="3"></textarea>
+          </div>
+          <div class="msg-form-footer">
+            <span class="msg-char-count"><span id="msgCount">0</span> / 200</span>
+            <button id="msgSubmit">送出祝福 &nbsp;🏮</button>
+          </div>
+          <div id="msgFeedback" class="msg-feedback"></div>
+        </div>
+      </div>
+
+      <!-- 留言列表 -->
+      <div class="msg-list" id="msgList">
+        <div class="msg-loading">载入中 Loading...</div>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div style="max-width:600px;margin:0 auto">
+      <div class="footer-logo">🏮</div>
+      <p class="f-zh">阿尔弗莱德大学 · 农历新年晚会</p>
+      <p class="f-en">Alfred University · Lunar New Year Celebration</p>
+      <div class="footer-line"></div>
+      <p class="f-small">春节快乐 · Wishing you joy, health, and prosperity in the New Year</p>
+    </div>
+  </footer>
+
+  <!-- Blessing Reminder Toast -->
+  <div class="blessing-toast" id="blessingToast">
+    <button class="blessing-toast-close">&times;</button>
+    <div class="blessing-toast-icon">🧧</div>
+    <div class="blessing-toast-zh">写下你的新春祝福吧！</div>
+    <div class="blessing-toast-en">Leave your New Year blessing ✨</div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="supabase.js"></script>
+  <script src="messages.js"></script>
+
+</body>
+</html>
